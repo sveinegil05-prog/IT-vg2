@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+>
+    </head>
+    <body>
+        <a href="/">Hjem!</a>
+        <% names.forEach(name => { %>
+        <p>Jeg kjenner noen ved navnet <%= name %></p>
+        <% }) %>
+
+        <hr />
+
+        <% if (fact) { %>
+        <h1 class="is-size-3 has-text-centered has-text-danger">Hello World
+             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit, magnam explicabo reiciendis unde eligendi voluptatum fuga illo soluta molestias odio laudantium ipsum assumenda voluptatem repudiandae sunt, cumque, sequi deserunt culpa.
+            </h1>
+        <% } %> <%= req.sfsrf %>
+    </body>
+</html>
